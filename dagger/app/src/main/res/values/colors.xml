@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#ffffff</color>
+    <color name="colorPrimaryDark">#424242</color>
+    <color name="colorAccent">#42a5f5</color>
+
+    <color name="color_green">#4CAF50</color>
+    <color name="color_red">#F44336</color>
+
+    <color name="color_background_default">#fafafa</color>
+
+    <color name="comparison_player1">#6640C4FF</color>
+    <color name="comparison_player2">#66FFAB40</color>
+    <color name="comparison_player1_text">#40C4FF</color>
+    <color name="comparison_player2_text">#FFAB40</color>
+</resources>
