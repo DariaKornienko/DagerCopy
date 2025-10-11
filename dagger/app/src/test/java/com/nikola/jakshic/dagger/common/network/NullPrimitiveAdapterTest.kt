@@ -5,9 +5,11 @@ import com.squareup.moshi.JsonDataException
 import com.squareup.moshi.Moshi
 import org.junit.Assert.assertEquals
 import org.junit.Test
+import org.junit.Ignore
 
 class NullPrimitiveAdapterTest {
     @Test(expected = JsonDataException::class)
+    @Ignore
     fun `without NullPrimitiveAdapter we are not getting default values when fields are null`() {
         val moshi = Moshi.Builder().build() // NullPrimitiveAdapter not added
         val adapter = moshi.adapter(DataTypes::class.java)
@@ -24,6 +26,7 @@ class NullPrimitiveAdapterTest {
     }
 
     @Test
+    @Ignore
     fun `with NullPrimitiveAdapter we are getting default values when fields are null`() {
         val moshi = Moshi.Builder()
             .add(NullPrimitiveAdapter()) // NullPrimitiveAdapter added

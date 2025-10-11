@@ -8,6 +8,7 @@ pluginManagement {
         id "com.google.dagger.hilt.android" version "$daggerVersion" apply false
         id "com.google.devtools.ksp" version "$kspVersion" apply false
         id "com.diffplug.spotless" version "$spotlessVersion" apply false
+        id "io.qameta.allure" version "$allureVersion" apply false
     }
     repositories {
         gradlePluginPortal()

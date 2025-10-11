@@ -6,6 +6,7 @@ plugins {
     id "com.google.dagger.hilt.android"
     id "com.google.devtools.ksp"
     id "com.diffplug.spotless"
+    id "io.qameta.allure"
 }
 
 android {
@@ -131,4 +132,20 @@ dependencies {
     testImplementation "junit:junit:4.13.2"
     androidTestImplementation "androidx.test:runner:1.6.2"
     androidTestImplementation "androidx.test.espresso:espresso-core:3.6.1"
+
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
+    testImplementation("androidx.arch.core:core-testing:2.2.0")
+
+    // Mockito
+    testImplementation("org.mockito.kotlin:mockito-kotlin:5.3.1")
+    testImplementation("org.mockito:mockito-inline:5.2.0") // для final-классов/inline-моков
+
+}
+
+allure {
+    adapter {
+        frameworks {
+        }
+    }
+    version = "2.27.0"
 }
